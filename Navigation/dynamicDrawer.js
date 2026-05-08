@@ -1,15 +1,25 @@
+import React from "react";
 import { createDrawerNavigator } from "@react-navigation/drawer";
-import Home from "../Pages/Home";
-import DynamicStack from "./dynamicStack";
-import routers from "../Utils/route";
+import MainTabs from "./MainTabs";
+import BookDetailsStack from "./BookDetailsStack";
 
 const Drawer = createDrawerNavigator();
 
-export default function DynamicDrawer() {
-  return (
-    <Drawer.Navigator screenOptions={{ headerShown: false }}>
-      <Drawer.Screen name={routers.home} component={Home} />
-      <Drawer.Screen name={routers.users} component={DynamicStack} />
-    </Drawer.Navigator>
-  );
-}
+const DynamicDrawer = () => (
+  <Drawer.Navigator
+    screenOptions={{ headerShown: false, drawerActiveTintColor: "#007bff" }}
+  >
+    <Drawer.Screen
+      name="Main"
+      component={MainTabs}
+      options={{ title: "Browse" }}
+    />
+    <Drawer.Screen
+      name="Details"
+      component={BookDetailsStack}
+      options={{ title: "Book Details" }}
+    />
+  </Drawer.Navigator>
+);
+
+export default DynamicDrawer;

@@ -1,10 +1,10 @@
 {
   "expo": {
-    "name": "UsersSearchApp",
-    "slug": "UsersSearchApp",
+    "name": "TheLocalShelf",
+    "slug": "TheLocalShelf",
     "version": "1.0.0",
     "orientation": "portrait",
-    "icon": "./assets/icon.png",
+    "icon": "./assets/book.png",
     "userInterfaceStyle": "light",
     "newArchEnabled": true,
     "splash": {

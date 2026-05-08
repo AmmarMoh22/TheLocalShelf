@@ -1,7 +1,7 @@
 const routers = Object.freeze({
   home: "home",
-  users: "users",
-  profile: "profile",
+  discover: "discover",
+  library: "library",
+  bookDetails: "bookDetails",
 });
-
 export default routers;
