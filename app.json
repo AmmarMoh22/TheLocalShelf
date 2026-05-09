@@ -1,10 +1,10 @@
 {
   "expo": {
-    "name": "TheLocalShelf",
-    "slug": "TheLocalShelf",
+    "name": "Contacts",
+    "slug": "Contacts",
     "version": "1.0.0",
     "orientation": "portrait",
-    "icon": "./assets/book.png",
+    "icon": "./assets/contacts.png",
     "userInterfaceStyle": "light",
     "newArchEnabled": true,
     "splash": {
